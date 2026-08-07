@@ -1,139 +1,157 @@
-# 🏥 Hospital El Carmen — Telemedicine Platform / Plataforma de Telemedicina
+# 🏥 Hospital El Carmen — Telemedicine Platform Case Study
 
-> 🇬🇧 English version below — Versión en español más abajo ⬇️
+> Professional portfolio case study. The original source code is private and owned by the institution.
 
----
+## 🇬🇧 English
 
-## 🇬🇧 English Version
+### Context
 
-### 🧩 Context
+During the COVID-19 pandemic, **Hospital El Carmen** needed a way to connect patients and healthcare professionals remotely while preserving the clinical workflow around scheduling and medical attention.
 
-During the COVID-19 pandemic, Hospital El Carmen needed a secure telemedicine platform to connect patients and healthcare professionals remotely.
+I participated as a **Senior Developer** in the design and implementation of a telemedicine platform that combined appointment scheduling, remote video sessions and clinical data capture.
 
-As a **Senior Developer**, I participated in designing and implementing a **scalable, containerized solution** for remote consultations, appointment scheduling, and clinical data management.
+### The problem
 
-### 🎯 Objective
+A useful telemedicine system requires more than embedding a video call. The workflow must coordinate:
 
-Provide a reliable and user-friendly telemedicine system to enable online consultations between doctors and patients.
+- patient scheduling;
+- professional access;
+- secure session entry;
+- real-time communication;
+- clinical attention data;
+- reliable backend persistence;
+- reproducible deployment and maintenance.
 
-### ⚙️ Tech Stack
+### My contribution
 
-| Layer                    | Technology                                            |
-| ------------------------ | ----------------------------------------------------- |
-| **Backend**              | Laravel 7                                             |
-| **Frontend**             | Angular 9                                             |
-| **Database**             | PostgreSQL                                            |
-| **Video Calls**          | [Jitsi Meet](https://jitsi.org/) integration (WebRTC) |
-| **Infrastructure**       | Docker (Frontend + Backend containers), Nginx         |
-| **Version Control / CI** | GitLab                                                |
+My work included:
 
-### 🚀 Key Achievements
+- backend development with **Laravel 7**;
+- frontend integration with **Angular**;
+- REST API development between frontend and backend;
+- **PostgreSQL** persistence;
+- integration of **Jitsi Meet / WebRTC** for remote sessions;
+- containerized deployment using **Docker**;
+- work on scheduling and clinical-attention workflows.
 
-* Integrated **Jitsi Meet** for real-time WebRTC video sessions.
-* Built a **secure appointment scheduling** module for doctors and patients.
-* Developed the **clinical session recording** workflow within the system.
-* Implemented RESTful APIs connecting the Angular frontend and Laravel backend.
-* Deployed the **entire stack using Docker** for consistent environments and simplified updates.
-* Scaled the platform to serve **30 000 + users** reliably.
-
-### 🧱 Architecture Overview
+### Architecture overview
 
 ```text
-[ Patient Browser ]
-        │
-        ▼
-[ Angular 9 (Docker) ]  →  [ Nginx ]
-        │
-        ▼
-[ Laravel 7 API (Docker) ]  →  [ PostgreSQL DB ]
-        │
-        └──→ [ Jitsi Meet Service (WebRTC) ]
+[ Patient / Professional Browser ]
+                │
+                ▼
+        [ Angular Frontend ]
+                │ REST
+                ▼
+          [ Laravel API ]
+           │          │
+           │          └────────▶ [ Jitsi / WebRTC ]
+           ▼
+      [ PostgreSQL ]
 ```
 
-### 🧪 Engineering Practices
+### Technology stack
 
-* Modular architecture (Service + Repository pattern)
-* Request validation and unit testing in Laravel
-* Docker Compose for multi-container orchestration
-* CI/CD pipelines via GitLab CI
+| Area | Technologies |
+| --- | --- |
+| Backend | Laravel 7 / PHP |
+| Frontend | Angular |
+| Database | PostgreSQL |
+| Video | Jitsi Meet, WebRTC |
+| Infrastructure | Docker, Nginx |
+| Version control / delivery | GitLab |
 
-### 🧾 Impact
+### Result
 
-* Enabled continuous healthcare access during lockdown.
-* Supported more than 30 000 successful teleconsultations.
+The platform supported remote healthcare delivery during the pandemic and **served more than 30,000 users**, according to the professional project record.
+
+### What this experience demonstrates
+
+- Ability to deliver software under **real operational pressure**.
+- Experience with **healthcare workflows** and user-facing clinical systems.
+- Integration of external real-time communication technology into a business application.
+- Full-stack understanding while maintaining a strong backend focus.
+- Experience deploying and maintaining containerized applications.
 
 ---
 
-## 🇪🇸 Versión en Español
+## 🇪🇸 Español
 
-### 🧩 Contexto
+### Contexto
 
-Durante la pandemia de COVID-19, el Hospital El Carmen necesitaba una plataforma de telemedicina segura que conectara a pacientes y profesionales de la salud de forma remota.
+Durante la pandemia de COVID-19, el **Hospital El Carmen** necesitaba conectar de forma remota a pacientes y profesionales de la salud manteniendo el flujo de agendamiento y atención clínica.
 
-Como **Desarrollador Senior**, participé en el diseño e implementación de una solución escalable y dockerizada para consultas médicas virtuales, agendamiento y registro de atenciones clínicas.
+Participé como **Desarrollador Senior** en el diseño e implementación de una plataforma de telemedicina que integraba agendamiento, videollamadas y registro de información asociada a la atención.
 
-### 🎯 Objetivo
+### El problema
 
-Proporcionar un sistema de telemedicina confiable y fácil de usar que permita consultas en línea entre pacientes y médicos.
+Una plataforma de telemedicina útil requiere mucho más que incorporar una videollamada. Debe coordinar:
 
-### ⚙️ Stack Tecnológico
+- agendamiento del paciente;
+- acceso del profesional;
+- ingreso seguro a la sesión;
+- comunicación en tiempo real;
+- registro de la atención;
+- persistencia confiable;
+- despliegue y mantenimiento reproducibles.
 
-| Capa                          | Tecnología                                                |
-| ----------------------------- | --------------------------------------------------------- |
-| **Backend**                   | Laravel 7                                                 |
-| **Frontend**                  | Angular 9                                                 |
-| **Base de Datos**             | PostgreSQL                                                |
-| **Videollamadas**             | Integración con [Jitsi Meet](https://jitsi.org/) (WebRTC) |
-| **Infraestructura**           | Docker (Frontend + Backend contenedorizados), Nginx       |
-| **Control de versiones / CI** | GitLab                                                    |
+### Mi participación
 
-### 🚀 Logros Claves
+Mi trabajo incluyó:
 
-* Integración de **Jitsi Meet** para videollamadas en tiempo real (WebRTC).
-* Implementación de un **sistema de agendamiento seguro** para pacientes y profesionales.
-* Desarrollo del módulo de **registro de atenciones clínicas** dentro de la plataforma.
-* API RESTful entre frontend Angular y backend Laravel usando PostgreSQL.
-* Despliegue completo mediante **Docker**, simplificando mantenimiento y actualizaciones.
-* Escalabilidad comprobada con más de **30 000 usuarios activos**.
+- desarrollo backend con **Laravel 7**;
+- integración frontend con **Angular**;
+- APIs REST entre frontend y backend;
+- persistencia en **PostgreSQL**;
+- integración con **Jitsi Meet / WebRTC**;
+- despliegue mediante **Docker**;
+- desarrollo de flujos de agendamiento y atención clínica.
 
-### 🧱 Arquitectura General
+### Arquitectura general
 
 ```text
-[ Navegador Paciente ]
-        │
-        ▼
-[ Angular 9 (Docker) ]  →  [ Nginx ]
-        │
-        ▼
-[ Laravel 7 API (Docker) ]  →  [ PostgreSQL ]
-        │
-        └──→ [ Servicio Jitsi Meet (WebRTC) ]
+[ Paciente / Profesional ]
+           │
+           ▼
+   [ Frontend Angular ]
+           │ REST
+           ▼
+     [ API Laravel ]
+       │          │
+       │          └────────▶ [ Jitsi / WebRTC ]
+       ▼
+  [ PostgreSQL ]
 ```
 
-### 🧪 Buenas Prácticas
+### Stack tecnológico
 
-* Arquitectura modular (Service + Repository).
-* Validaciones y pruebas unitarias en Laravel.
-* Orquestación de contenedores con Docker Compose.
-* CI/CD automatizado con GitLab CI.
+| Área | Tecnologías |
+| --- | --- |
+| Backend | Laravel 7 / PHP |
+| Frontend | Angular |
+| Base de datos | PostgreSQL |
+| Videollamadas | Jitsi Meet, WebRTC |
+| Infraestructura | Docker, Nginx |
+| Control de versiones / entrega | GitLab |
 
-### 🧽 Impacto
+### Resultado
 
-* Acceso continuo a la salud durante la pandemia.
-* Más de **30 000 teleconsultas** realizadas exitosamente.
+La plataforma permitió mantener atención remota durante la pandemia y **atendió a más de 30.000 usuarios**, de acuerdo con el registro profesional del proyecto.
+
+### Qué demuestra esta experiencia
+
+- Capacidad para entregar software bajo **presión operacional real**.
+- Experiencia con **flujos clínicos y sistemas de salud**.
+- Integración de tecnología de comunicación en tiempo real dentro de una aplicación de negocio.
+- Experiencia full stack con fuerte orientación backend.
+- Despliegue y mantenimiento de aplicaciones contenedorizadas.
 
 ---
 
-## 👨‍💻 Author
+## Contact
 
-**Rodrigo Guerra Cortés**
-Full Stack Developer — Chile 🇨🇱
-📧 [rguerracortes@gmail.com](mailto:rguerracortes@gmail.com)
-🌐 [LinkedIn](https://linkedin.com/in/rodrigoguerracortes)
+**Rodrigo Guerra Cortés**  
+Backend & Integration Engineer — Chile 🇨🇱  
+[GitHub Profile](https://github.com/RodrigoGuerraCortes) · [LinkedIn](https://www.linkedin.com/in/rodrigo-guerra-cortes) · [Email](mailto:rguerracortes@gmail.com)
 
----
-
-## 🧪 License
-
-This documentation is part of Rodrigo Guerra’s professional portfolio.
-The source code of the original Hospital El Carmen system is private and owned by the institution.
+> This repository contains a high-level description of professional work only. No proprietary source code, credentials or confidential institutional information is included.
